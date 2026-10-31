@@ -1,1 +1,2 @@
 timestamp,node_id,change_type,summary,file_path,sha256,commit_ref
+2026-10-31T10:53:33+08:00,hub-bootstrap,ADD,契约V1.1与引导说明入仓,README.md,MANUAL,bc40ac9078d8
