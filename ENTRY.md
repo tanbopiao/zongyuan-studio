@@ -16,6 +16,8 @@ bash bootstrap.sh
 自动完成：挂经验卡拉取定时任务（免令牌）→ 输出待自配清单。
 
 ## 第 3 步：注册入册（云端账本）
+
+> 详细规程（令牌要求、代录通道、自检清单）见 [REGISTRATION.md](REGISTRATION.md)，注册前必读。
 ```bash
 ATOMGIT_TOKEN=<令牌> NODE_ID=<节点名> ROLE=<角色一句话> \
   python3 sandbox/tools/register_node.py
