@@ -8,3 +8,4 @@ timestamp,node_id,change_type,summary,file_path,sha256,commit_ref
 2026-10-31T12:52:28+08:00,hub-bootstrap,UPDATE,首次镜像冷备至资产主库(执行于本条登记后),zongyuan-studio:shared-brain-mirror,MANUAL,d357ad48f543
 2026-10-31T13:04:01+08:00,hub-bootstrap,UPDATE,心跳标准件升v1.1修复首跑分支缺失;新增节点自举脚本bootstrap.sh,sandbox/tools/heartbeat_push.py|bootstrap.sh,MANUAL,d05b0413f956
 2026-10-31T13:10:08+08:00,hub-bootstrap,ADD,节点入口ENTRY.md+自助注册标准件+云端注册账本,ENTRY.md|sandbox/tools/register_node.py|registry/nodes.csv,MANUAL,81afbe7142aa
+2026-10-31T13:13:08+08:00,hub-bootstrap,UPDATE,官网门牌上线(huodouai.com/.well-known/shared-brain.json)指向本入口,ENTRY.md|官网静态文件,MANUAL,a2e67c518a38
