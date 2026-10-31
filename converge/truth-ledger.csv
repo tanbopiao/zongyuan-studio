@@ -21,3 +21,4 @@ timestamp,node_id,change_type,summary,file_path,sha256,commit_ref
 2026-10-31T19:43:30+08:00,hub-bootstrap,ADD,具身能力沉淀路线图:借赛养兵,虚实双形态内核战略,EMBODIED-ROADMAP.md,MANUAL,0663d6f405a3
 2026-10-31T19:50:37+08:00,hub-bootstrap,ADD,工单TASK-VERIFIER-001签发:独立验证器最小原型(宗源批,承接ZONGYUAN-ROOT),tasks/TASK-VERIFIER-001.md,MANUAL,391c4ed8cc1a
 2026-10-31T20:03:13+08:00,hub-bootstrap,ADD,WALL-OSS-0.5深度溯源档案+具身经验卡011/012候补,converge/knowledge/embodied/|sandbox/lessons-incoming/,MANUAL,c434ebbb98c7
+2026-10-31T20:11:25+08:00,hub-bootstrap,ADD,具身认知架构地图入核(元极恒一视角,ZONGYUAN-ROOT产出+补遗评测可信度),converge/knowledge/embodied/embodied-cognition-map.md,MANUAL,5778543b4fb8
