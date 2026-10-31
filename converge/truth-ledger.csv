@@ -38,3 +38,4 @@ timestamp,node_id,change_type,summary,file_path,sha256,commit_ref
 2026-10-31T21:04:13+08:00,adjudication,SOURCE_REVIEW,KD-MATH-0001数学基底评审:通过但必补无穷公理(无限维合法性根基),环定义补严,约束2/3与QUANTUM-ISO案呼应,converge/seed-truth/KD-MATH-0001-review.md,MANUAL,4387a1fc971a
 2026-10-31T21:05:10+08:00,adjudication,SOURCE_REVIEW,KD-SEM-0001语义转译评审:通过declared_framework,框架4数学表述需重写(逆定义空话+不动点稠密混用),Brenier前提条件应补,converge/seed-truth/KD-SEM-0001-review.md,MANUAL,0ff151cc92fe
 2026-10-31T21:06:34+08:00,adjudication,SOURCE_REVIEW,KD-LIE-0001李群评审:通过declared_framework,精度五份最高(指数映射非满射自标),两处标签微调(尺度对称对应膨胀荷/SU(2)二维表示),converge/seed-truth/KD-LIE-0001-review.md,MANUAL,7f64bd9e1faf
+2026-10-31T21:07:49+08:00,adjudication,SOURCE_REVIEW,KD-THEO-0003公式补全集评审:降格为formalism_draft,公式1均匀分布反例+四处类型错误+Ω常数混用,新规则锁≠证,converge/seed-truth/KD-THEO-0003-review.md,MANUAL,089f5b051d44
