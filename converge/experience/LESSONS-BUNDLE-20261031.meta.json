@@ -1,0 +1,13 @@
+{
+  "bundle_id": "LESSONS-BUNDLE-20261031",
+  "issued": "2026-10-31 10:22",
+  "issued_by": "宗源 10:20 拍板「把8张卡同步到各节点」",
+  "pull_url": "https://www.huodouai.com/_zongyuan-assets/lessons/lessons-bundle-20261031.json",
+  "sync_targets": [
+    "NODE-DEV-DOUBAO-WORK-001",
+    "CLOUD-HUB",
+    "NODE-WORKER-001",
+    "KUNLUN-DONGTIAN",
+    "NODE-CLOUD-SH-001"
+  ]
+}
