@@ -1,0 +1,26 @@
+{
+  "receipt_id": "KERNEL-OPT-001-002-RECEIPT",
+  "title": "元极恒一内核改造 · OPT-001 分段熔断 + OPT-002 版本树回滚 交付回执",
+  "baseline_anchor": "Ω₀⊂⊙∞⊂Ω｜DID-BR-000002",
+  "processed_at": "2026-11-01",
+  "authority": "宗源 11-01 06:10 拍板「OPT-001002现在动内核」",
+  "deliverables": [
+    {"file": "kernel-opts/opt-001-inference-fuse.py", "sha256_16": "85c1be9d52c483f6…", "selftest": "PASS（12步推演按水位3固化4段，真值节点零丢失）"},
+    {"file": "kernel-opts/opt-002-evolution-tree.py", "sha256_16": "6b4f76a6914dfd81…", "selftest": "PASS（好分支并入/低分隔离回滚/公理违例隔离/手动回滚留档）"}
+  ],
+  "design_notes": {
+    "OPT-001": "分段快照+栈水位/段超时双熔断判据；中间真值节点全保留哈希链存证；独立开关 enabled=False 零介入",
+    "OPT-002": "可信链 trusted-chain.json 为基线；稳态评分低于阈值或公理校验（只增不覆盖+无删除性操作）失败 → 隔离区留档+自动回滚；手动回滚被摘节点转隔离不物理删除"
+  },
+  "acceptance_alignment": {
+    "不改四大元公理": "对齐——公理校验作为回滚判据内嵌",
+    "模块独立开关": "对齐——两者均带 enabled 开关",
+    "SHA256存证回执": "对齐——快照/回执/清单三级哈希",
+    "叙事中台资产兼容": "对齐——纯内核侧模块，未触碰任何资产链路"
+  },
+  "integration_hooks": [
+    "昆仑洞天进化轮：每小时轮产物 commit() 进版本树，坏分支自动隔离（下一步接钩子）",
+    "AxiomGate 状态栈：SegmentFuse 包裹长链路推演（待内核侧接线）"
+  ],
+  "promotion": "正式入核需走评审单通道，合并权归宗源——评审单材料已备齐，随时提交"
+}
