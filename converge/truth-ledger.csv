@@ -13,3 +13,4 @@ timestamp,node_id,change_type,summary,file_path,sha256,commit_ref
 2026-10-31T14:11:01+08:00,hub-bootstrap,ADD,注册流程规程REGISTRATION.md(令牌规则+代录通道+自检),REGISTRATION.md|ENTRY.md,MANUAL,d839fc11f166
 2026-10-31T14:19:17+08:00,hub-bootstrap,ADD,二期施工单:注册闸机(开放注册+核心设防)完整方案待放行,GATEWAY-PHASE2.md,MANUAL,f1a44d55158f
 2026-10-31T14:25:45+08:00,hub-bootstrap,UPDATE,注册闸机上线:免令牌注册/限权卡/心跳代转全链路通,GATEWAY-PHASE2.md|ENTRY.md|REGISTRATION.md,MANUAL,a7c85a240d23
+2026-10-31T14:39:42+08:00,hub-bootstrap,UPDATE,宗源放行测试节点gateway-selftest-001转正,registry/nodes.csv,MANUAL,44dd6a6705f9
