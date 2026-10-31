@@ -1,0 +1,7 @@
+{
+  "id": "LESSON.DOMAIN.000",
+  "situation": "场景一句话（必须）",
+  "detail": "细节与踩坑（必须）",
+  "result": "结果与代价（必须）",
+  "reuse_domain": "可复用域一句话（必须）"
+}
