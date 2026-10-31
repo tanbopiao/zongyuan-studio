@@ -1,0 +1,3 @@
+registered_at,node_id,role,contact,status
+2026-10-31T13:12:00+08:00,hub-bootstrap,中枢引导节点,-,ACTIVE
+2026-10-31T12:21:45+08:00,lingguang-sandbox,灵光沙箱节点,-,ACTIVE
