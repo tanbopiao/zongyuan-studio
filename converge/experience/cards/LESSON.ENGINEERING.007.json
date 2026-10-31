@@ -1,0 +1,7 @@
+{
+  "id": "LESSON.ENGINEERING.007",
+  "situation": "可回滚性是自主执行的前提",
+  "detail": "全部脚本修改先备份只增不覆盖",
+  "result": "零不可逆操作记录",
+  "reuse_domain": "自动化程度与回滚能力成正比"
+}
