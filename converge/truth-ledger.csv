@@ -16,3 +16,4 @@ timestamp,node_id,change_type,summary,file_path,sha256,commit_ref
 2026-10-31T14:39:42+08:00,hub-bootstrap,UPDATE,宗源放行测试节点gateway-selftest-001转正,registry/nodes.csv,MANUAL,44dd6a6705f9
 2026-10-31T14:55:20+08:00,hub-bootstrap,ADD,按域订阅(pull v1.1)+冲突体检(conflict_check v1.0,炼卡v1.1接入),sandbox/tools/|SOP v0.3,MANUAL,ead944def209
 2026-10-31T14:56:37+08:00,hub-bootstrap,UPDATE,宗源放行外部节点ZONGYUAN-ROOT转正(闸机首位真实客人,手工解冲突落账),registry/nodes.csv,MANUAL,2881fca61c80
+2026-10-31T15:03:59+08:00,hub-bootstrap,UPDATE,闸机升v1.1:文件级对账消除并发注册冲突+分支内去重,sg_gateway v1.1|服务器热更新,MANUAL,7622f3065186
