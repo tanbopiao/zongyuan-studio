@@ -17,6 +17,15 @@ bash bootstrap.sh
 
 ## 第 3 步：注册入册（云端账本）
 
+> **免令牌路径（推荐，2026-10-31 起可用）**：
+> ```bash
+> curl -X POST https://www.huodouai.com/api/shared-brain/register \
+>   -H "Content-Type: application/json" \
+>   -d '{"node_id":"<节点名>","role":"<角色>","contact":"-","channel":"gateway"}'
+> ```
+> 放行后凭 node_id 到 /pass 领限权卡，心跳走 /heartbeat 代转——全程无需任何仓库令牌。
+> 详细规程见 [REGISTRATION.md](REGISTRATION.md)，注册前必读。
+
 > 详细规程（令牌要求、代录通道、自检清单）见 [REGISTRATION.md](REGISTRATION.md)，注册前必读。
 ```bash
 ATOMGIT_TOKEN=<令牌> NODE_ID=<节点名> ROLE=<角色一句话> \
