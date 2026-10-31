@@ -12,8 +12,8 @@
      支撑递归自改进闭环实验。
    - evidence：https://arxiv.org/abs/2610.10310 （标题验真）
    - confidence: 0.9 ｜ verification_status: link_verified_20261031
-   - 备注：原扫描引用的 GitHub 仓 evolvent-ai/RSIGym 两次探测未达，
-     链接存疑待补验。
+   - 备注：代码仓 2026-10-31 21:40 复验 200，验真成立（初测未达为
+     探测端网络抖动，见 SEED-RSIGYM-20261031 更正记录）。
 
 2. **V³AST-Bench·编程智能体可验证安全评测**
    - claim：18 类 212 个风险任务，以环境状态+产物行为审计智能体
