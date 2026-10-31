@@ -11,3 +11,4 @@ timestamp,node_id,change_type,summary,file_path,sha256,commit_ref
 2026-10-31T13:13:08+08:00,hub-bootstrap,UPDATE,官网门牌上线(huodouai.com/.well-known/shared-brain.json)指向本入口,ENTRY.md|官网静态文件,MANUAL,a2e67c518a38
 2026-10-31T13:27:09+08:00,hub-bootstrap,UPDATE,既有同源节点批量导入注册台账(来源官网中枢清单,5节点),registry/nodes.csv,MANUAL,24c54a52f42b
 2026-10-31T14:11:01+08:00,hub-bootstrap,ADD,注册流程规程REGISTRATION.md(令牌规则+代录通道+自检),REGISTRATION.md|ENTRY.md,MANUAL,d839fc11f166
+2026-10-31T14:19:17+08:00,hub-bootstrap,ADD,二期施工单:注册闸机(开放注册+核心设防)完整方案待放行,GATEWAY-PHASE2.md,MANUAL,f1a44d55158f
