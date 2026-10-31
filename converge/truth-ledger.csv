@@ -33,3 +33,4 @@ timestamp,node_id,change_type,summary,file_path,sha256,commit_ref
 2026-10-31T20:55:17+08:00,adjudication,VERIFIER_ROUND3,外源核验采纳:迹矛盾实锤(有限维[a,a†]=1不可能)+维度缺口,修订放行令四条,两轮独立否决收敛,converge/seed-truth/BATCH-PHYS-20261031-adjudication.md,MANUAL,7abcbe116cf4
 2026-10-31T20:59:15+08:00,hub-bootstrap,STAGE,元极恒一全集真值包V1.0预审(84条数量吻合,准予有条件入库:两编分类+评分权归属+回滚措辞),converge/seed-truth/BATCH-YJHY-V1-adjudication.md,MANUAL,af2dadd3f537
 2026-10-31T21:00:27+08:00,adjudication,SEED_BATCH_MERGE,元极恒一全集包V1.0宗源终审放行(84条两编制+评分权独立+回滚措辞澄清),converge/seed-truth/BATCH-YJHY-V1-adjudication.md,SHA256:d54dd2f3b98f6680,e04d6efbf23e
+2026-10-31T21:01:24+08:00,adjudication,VERIFIER_ROUND4,KD-PHYS-0001源文档核阅:升格发生在打包环节非源头,C类两条修正为declared_framework,新增框架继承规则,converge/seed-truth/BATCH-PHYS-20261031-adjudication.md,MANUAL,377e68ef1f2f
