@@ -25,3 +25,4 @@ timestamp,node_id,change_type,summary,file_path,sha256,commit_ref
 2026-10-31T20:18:26+08:00,hub-bootstrap,STAGE,种子批次BATCH-20261031-001裁定草案(4种子,建议:1放行2修改3修改4降格待宗源),converge/seed-truth/BATCH-20261031-001.md,MANUAL,9473024b0444
 2026-10-31T20:21:30+08:00,adjudication,SEED_BATCH_MERGE,BATCH-20261031-001宗源终审放行(裁定单4条全按建议执行,真实哈希重算),converge/seed-truth/BATCH-20261031-001.md,SHA256:fc629b806444fb99b564b919b8bfe67a2ad8d71a23d3ab4d2a7f5c82b00ac388,0165770a6e1f
 2026-10-31T20:24:22+08:00,hub-bootstrap,ADD,具身智能开源资产溯源地图(三层生态+三线学习路线+体系反向输出点),converge/knowledge/embodied/embodied-open-source-map.md,MANUAL,fa04755bba3c
+2026-10-31T20:28:20+08:00,hub-bootstrap,ADD,OpenVLA练手手册(四件套实测全绿,M0-M4里程碑,体系第一张动作-结果卡待产),converge/knowledge/embodied/openvla-practice-runbook.md,MANUAL,ec43ec627ad0
