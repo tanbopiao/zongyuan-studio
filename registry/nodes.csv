@@ -7,3 +7,4 @@ registered_at,node_id,role,contact,channel,status
 2026-10-31T13:27:09+08:00,KUNLUN-DONGTIAN,昆仑洞天(L3),-,existing-roster(通道待自报),ACTIVE
 2026-10-31T13:27:09+08:00,NODE-CLOUD-SH-001,腾讯云轻量·上海(L2),-,existing-roster(通道待自报),ACTIVE
 2026-10-31T14:25:26+08:00,gateway-selftest-001,闸机联调测试节点,-,gateway,PENDING_REVIEW
+2026-10-31T14:54:30+08:00,ZONGYUAN-ROOT,外部节点（元极恒一外源轨道）,-,gateway,PENDING_REVIEW
