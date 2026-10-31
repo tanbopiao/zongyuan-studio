@@ -2,3 +2,4 @@ timestamp,node_id,change_type,summary,file_path,sha256,commit_ref
 2026-10-31T10:53:33+08:00,hub-bootstrap,ADD,契约V1.1与引导说明入仓,README.md,MANUAL,bc40ac9078d8
 2026-10-31T12:13:56+08:00,hub-bootstrap,ADD,经验层首批：八卡+元数据+提炼规范+说明,converge/experience/,MANUAL,53f909b002e4
 2026-10-31T12:21:59+08:00,hub-bootstrap,ADD,高阶功能一期：拍板日志+节点心跳台账+炼卡流水线SOP,converge/decision|converge/heartbeat|converge/rule/,MANUAL,3344403c05fe
+2026-10-31T12:25:06+08:00,hub-bootstrap,ADD,二期准备包：心跳推送标准件+炼卡校验器+联邦同步设计稿,sandbox/tools|sandbox/lessons-incoming|converge/rule/,MANUAL,4af35dc5e697
