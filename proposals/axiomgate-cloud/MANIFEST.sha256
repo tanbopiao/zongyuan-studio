@@ -1,0 +1,7 @@
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  ./MANIFEST.sha256
+2d14d7bed3e9a96b94ff0f412da5d5af0a5a19961723de05e2d3251dc16945f9  ./cloud/DEPLOY.md
+8909aa7c5bb9c50263a56372adc931d8811de0a0607c0a6b1caf93d18239b9fc  ./cloud/axiomgate/axiomgate.service
+6550710488ed319d20185341eb68413c8b369d28749633d9477a5c7c5e8a7940  ./cloud/axiomgate/core.py
+5e2d1ddf745ba4df956818ebfc97bcef2c1da822d433cf49c70ac6a78cdb6d01  ./cloud/axiomgate/rules.json
+54c12348074b890074d84ae8ff7ee1a020ca4fcdcd47d005425e831a72547fb1  ./cloud/axiomgate/server.py
+b8a063ba0cee94dafb84d4b24d9d01b3e7a3fc7c55088f98648dcfeaa62e8259  ./cloud/deploy.sh
