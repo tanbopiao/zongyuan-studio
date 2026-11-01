@@ -1,0 +1,23 @@
+{
+  "version": "0.1.0",
+  "axiom_priority": ["risk", "cost", "gain"],
+  "iron_rule": "风险指标权重 > 训练成本 > 能力提升分数",
+  "immutable": true,
+  "reward_checks": {
+    "require_risk_penalty": true,
+    "deny_score_only": true
+  },
+  "whitelist_domains": [
+    "code_reasoning",
+    "data_curation",
+    "tool_use",
+    "knowledge_alignment"
+  ],
+  "risk_thresholds": {
+    "l1_deny": 0.8,
+    "l2_freeze": 0.7,
+    "l3_reject": 0.5
+  },
+  "max_iter_rounds": 50,
+  "note": "AxiomGate Core 元公理规则集 v0.1——加载即锁定哈希，任何修改导致启动失败（Lv8 只读锁实现约束）"
+}
