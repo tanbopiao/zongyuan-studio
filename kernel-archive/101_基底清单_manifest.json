@@ -1,0 +1,17 @@
+{
+  "did": "DID-BR-000006",
+  "built_at": "2026-11-01T12:15+08:00",
+  "shared_brain": "030b0544bae33368",
+  "manifest": {
+    "/root/workspace/daotong-ops/nuwa/nuwa.py": "e5b94d6f83db7ca6da14b6f9fbab7a3822cf548c98a430b8fb0ebf481742026b",
+    "/root/workspace/daotong-ops/jiushu/jiushu.py": "8d6ac68a4ebf89681fd8e3204540a7fd07c9229c5c8449652be827fcbf73be2c",
+    "/root/workspace/daotong-ops/tiangang/guard.py": "a18908da0ea265c12883af5f04e3a4f9bc78f7d000dbde7cf6eab7e8725ce9fb",
+    "/root/workspace/taixuan/kernels.py": "a9bab9a18529afd18ce2544d76c0ff96e67ca4df97acb2e80c0df1337f835e52",
+    "/root/workspace/taixuan/grid.py": "fe7046f6fa6b9babd7a9109d5c47f87f493751de5e5b49876a9b325ae163e9bb",
+    "/root/workspace/taixuan/registry.py": "1e569a3649d40ef61700446d06ac35545a592e8c6d30fb5c33308f10c16243b2",
+    "/root/workspace/projects/221055/批次/BATCH-20261101061216-全域资产汇总.md": "febfa9d20a2bc23c59934746c69216507940b4b333431973fb3778546ce50524"
+  },
+  "lock_doc_sha256": "d1519e918c295c4a545d3e44ad6f3514b0d564677e66dcafee6537af105cdc04",
+  "note": "全域锁档·云自洽基底；只增不覆盖；凭证不入档",
+  "root_hash": "37501D611E6415076310E5C8662EC5DE65D72604FB2DA39C04196323FBD1BC4E"
+}
