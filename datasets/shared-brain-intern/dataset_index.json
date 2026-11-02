@@ -1,0 +1,48 @@
+{
+  "project": "shared-brain × 书生平台",
+  "version": "1.0",
+  "created_date": "2026-11-02",
+  "description": "书生平台 InternStudio 与 shared-brain 集成所需的数据集、需求、挑战-方案对照及架构文档索引。",
+  "datasets": [
+    {
+      "id": "DS-001",
+      "name": "shared_brain_knowledge.jsonl",
+      "path": "datasets/shared-brain-intern/shared_brain_knowledge.jsonl",
+      "format": "JSONL",
+      "record_count": 20,
+      "description": "shared-brain 项目知识库，包含项目定位、公理体系、分支模型、组件和流程等 20 条核心知识。"
+    },
+    {
+      "id": "DS-002",
+      "name": "intern_platform_requirements.json",
+      "path": "datasets/shared-brain-intern/intern_platform_requirements.json",
+      "format": "JSON",
+      "record_count": 13,
+      "description": "书生平台 InternStudio 技术需求清单，覆盖分布式训练、数据工程、训练管理、对齐微调、评测、部署和多智能体协作。"
+    },
+    {
+      "id": "DS-003",
+      "name": "challenges_solutions.jsonl",
+      "path": "datasets/shared-brain-intern/challenges_solutions.jsonl",
+      "format": "JSONL",
+      "record_count": 4,
+      "description": "书生平台面临的四大技术难题及其与 shared-brain 集成后的解决方案。"
+    },
+    {
+      "id": "DS-004",
+      "name": "integration_architecture.md",
+      "path": "datasets/shared-brain-intern/integration_architecture.md",
+      "format": "Markdown",
+      "record_count": 1,
+      "description": "shared-brain 与书生平台集成架构文档，包括总体思路、架构图、组件映射和关键流程。"
+    },
+    {
+      "id": "DS-005",
+      "name": "dataset_index.json",
+      "path": "datasets/shared-brain-intern/dataset_index.json",
+      "format": "JSON",
+      "record_count": 1,
+      "description": "本索引文件，汇总所有数据集的元信息。"
+    }
+  ]
+}
