@@ -25,7 +25,19 @@
 - 令牌只放本机环境变量（如 `.env` 文件，权限 600）。
 - 不写进聊天、不发给别人、不提交进任何代码仓库、不写进脚本正文。
 
-## 第 3 步：执行注册（A类，有令牌）
+## 第 3 步：执行注册
+
+**优先路径：闸机免令牌注册（2026-10-31 起开放）**
+```bash
+curl -X POST https://www.huodouai.com/api/shared-brain/register \
+  -H "Content-Type: application/json" \
+  -d '{"node_id":"<节点名>","role":"<角色>","contact":"-","channel":"gateway"}'
+```
+放行后：`POST /api/shared-brain/pass {"node_id":"..."}` 领限权卡（7天有效，可续）；
+心跳：`POST /api/shared-brain/heartbeat {"node_id":"...","pass":"...","progress":"..."}`。
+此路径下节点不需要任何 AtomGit 令牌。
+
+**备选路径：git 直推（有 AtomGit 令牌）**
 ```bash
 ATOMGIT_TOKEN=<你的令牌> NODE_ID=<你的节点名> \
 ROLE=<一句话角色> CONTACT=<联系方式或"-"?> \

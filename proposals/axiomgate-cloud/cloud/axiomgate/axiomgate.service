@@ -1,0 +1,14 @@
+[Unit]
+Description=AxiomGate Fence Service (KL guard, port 18060)
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/zongyuan-root/axiomgate
+ExecStart=/usr/bin/python3 /opt/zongyuan-root/axiomgate/server.py
+Restart=always
+RestartSec=5
+Environment=PYTHONUNBUFFERED=1
+
+[Install]
+WantedBy=multi-user.target

@@ -12,3 +12,37 @@ timestamp,node_id,change_type,summary,file_path,sha256,commit_ref
 2026-10-31T13:27:09+08:00,hub-bootstrap,UPDATE,既有同源节点批量导入注册台账(来源官网中枢清单,5节点),registry/nodes.csv,MANUAL,24c54a52f42b
 2026-10-31T14:11:01+08:00,hub-bootstrap,ADD,注册流程规程REGISTRATION.md(令牌规则+代录通道+自检),REGISTRATION.md|ENTRY.md,MANUAL,d839fc11f166
 2026-10-31T14:19:17+08:00,hub-bootstrap,ADD,二期施工单:注册闸机(开放注册+核心设防)完整方案待放行,GATEWAY-PHASE2.md,MANUAL,f1a44d55158f
+2026-10-31T14:25:45+08:00,hub-bootstrap,UPDATE,注册闸机上线:免令牌注册/限权卡/心跳代转全链路通,GATEWAY-PHASE2.md|ENTRY.md|REGISTRATION.md,MANUAL,a7c85a240d23
+2026-10-31T14:39:42+08:00,hub-bootstrap,UPDATE,宗源放行测试节点gateway-selftest-001转正,registry/nodes.csv,MANUAL,44dd6a6705f9
+2026-10-31T14:55:20+08:00,hub-bootstrap,ADD,按域订阅(pull v1.1)+冲突体检(conflict_check v1.0,炼卡v1.1接入),sandbox/tools/|SOP v0.3,MANUAL,ead944def209
+2026-10-31T14:56:37+08:00,hub-bootstrap,UPDATE,宗源放行外部节点ZONGYUAN-ROOT转正(闸机首位真实客人,手工解冲突落账),registry/nodes.csv,MANUAL,2881fca61c80
+2026-10-31T15:03:59+08:00,hub-bootstrap,UPDATE,闸机升v1.1:文件级对账消除并发注册冲突+分支内去重,sg_gateway v1.1|服务器热更新,MANUAL,7622f3065186
+2026-10-31T18:15:05+08:00,hub-bootstrap,ADD,候补批次009/010开评审单(宗源准推,对真库体检双CLEAN),draft-hub-bootstrap,MANUAL,a0dd54be0807
+2026-10-31T19:43:30+08:00,hub-bootstrap,ADD,具身能力沉淀路线图:借赛养兵,虚实双形态内核战略,EMBODIED-ROADMAP.md,MANUAL,0663d6f405a3
+2026-10-31T19:50:37+08:00,hub-bootstrap,ADD,工单TASK-VERIFIER-001签发:独立验证器最小原型(宗源批,承接ZONGYUAN-ROOT),tasks/TASK-VERIFIER-001.md,MANUAL,391c4ed8cc1a
+2026-10-31T20:03:13+08:00,hub-bootstrap,ADD,WALL-OSS-0.5深度溯源档案+具身经验卡011/012候补,converge/knowledge/embodied/|sandbox/lessons-incoming/,MANUAL,c434ebbb98c7
+2026-10-31T20:11:25+08:00,hub-bootstrap,ADD,具身认知架构地图入核(元极恒一视角,ZONGYUAN-ROOT产出+补遗评测可信度),converge/knowledge/embodied/embodied-cognition-map.md,MANUAL,5778543b4fb8
+2026-10-31T20:18:26+08:00,hub-bootstrap,STAGE,种子批次BATCH-20261031-001裁定草案(4种子,建议:1放行2修改3修改4降格待宗源),converge/seed-truth/BATCH-20261031-001.md,MANUAL,9473024b0444
+2026-10-31T20:21:30+08:00,adjudication,SEED_BATCH_MERGE,BATCH-20261031-001宗源终审放行(裁定单4条全按建议执行,真实哈希重算),converge/seed-truth/BATCH-20261031-001.md,SHA256:fc629b806444fb99b564b919b8bfe67a2ad8d71a23d3ab4d2a7f5c82b00ac388,0165770a6e1f
+2026-10-31T20:24:22+08:00,hub-bootstrap,ADD,具身智能开源资产溯源地图(三层生态+三线学习路线+体系反向输出点),converge/knowledge/embodied/embodied-open-source-map.md,MANUAL,fa04755bba3c
+2026-10-31T20:28:20+08:00,hub-bootstrap,ADD,OpenVLA练手手册(四件套实测全绿,M0-M4里程碑,体系第一张动作-结果卡待产),converge/knowledge/embodied/openvla-practice-runbook.md,MANUAL,ec43ec627ad0
+2026-10-31T20:38:39+08:00,hub-bootstrap,ADD,体系定位真值锁档(L1-L4系统层,ZONGYUAN-ROOT评估+三条补强),converge/knowledge/system-positioning.md,MANUAL,51af726b62dc
+2026-10-31T20:44:15+08:00,hub-bootstrap,STAGE,PHYS-SEED-TRUTH-20261031预审裁定(A类2放行/B类4降档design_spec/C类4降格或归档,QUANTUM-ISO降conjecture),converge/seed-truth/BATCH-PHYS-20261031-adjudication.md,MANUAL,phys-batch
+2026-10-31T20:46:27+08:00,adjudication,SEED_BATCH_MERGE,PHYS-SEED-TRUTH-20261031宗源终审放行(A2/B4/C4,QUANTUM-ISO降conjecture待证明文本),converge/seed-truth/BATCH-PHYS-20261031-adjudication.md,SHA256:187a8b406402be2f,620d8e44f006
+2026-10-31T20:52:54+08:00,adjudication,VERIFIER_ROUND2,QUANTUM-ISO证明结构评审:结构合格维持conjecture,模块3同胚被初等拓扑否决,两处表述越界,公理4残缺,converge/seed-truth/BATCH-PHYS-20261031-adjudication.md,MANUAL,09e3a7ecd75d
+2026-10-31T20:55:17+08:00,adjudication,VERIFIER_ROUND3,外源核验采纳:迹矛盾实锤(有限维[a,a†]=1不可能)+维度缺口,修订放行令四条,两轮独立否决收敛,converge/seed-truth/BATCH-PHYS-20261031-adjudication.md,MANUAL,7abcbe116cf4
+2026-10-31T20:59:15+08:00,hub-bootstrap,STAGE,元极恒一全集真值包V1.0预审(84条数量吻合,准予有条件入库:两编分类+评分权归属+回滚措辞),converge/seed-truth/BATCH-YJHY-V1-adjudication.md,MANUAL,af2dadd3f537
+2026-10-31T21:00:27+08:00,adjudication,SEED_BATCH_MERGE,元极恒一全集包V1.0宗源终审放行(84条两编制+评分权独立+回滚措辞澄清),converge/seed-truth/BATCH-YJHY-V1-adjudication.md,SHA256:d54dd2f3b98f6680,e04d6efbf23e
+2026-10-31T21:01:24+08:00,adjudication,VERIFIER_ROUND4,KD-PHYS-0001源文档核阅:升格发生在打包环节非源头,C类两条修正为declared_framework,新增框架继承规则,converge/seed-truth/BATCH-PHYS-20261031-adjudication.md,MANUAL,377e68ef1f2f
+2026-10-31T21:02:55+08:00,adjudication,SOURCE_REVIEW,KD-TOPO-0001拓扑基底评审:通过declared_framework,三处小修(紧致过强/第二可数/闭曲面限定),框架继承规则首批正面基准,converge/seed-truth/KD-TOPO-0001-review.md,MANUAL,aa8751f8eaf8
+2026-10-31T21:04:13+08:00,adjudication,SOURCE_REVIEW,KD-MATH-0001数学基底评审:通过但必补无穷公理(无限维合法性根基),环定义补严,约束2/3与QUANTUM-ISO案呼应,converge/seed-truth/KD-MATH-0001-review.md,MANUAL,4387a1fc971a
+2026-10-31T21:05:10+08:00,adjudication,SOURCE_REVIEW,KD-SEM-0001语义转译评审:通过declared_framework,框架4数学表述需重写(逆定义空话+不动点稠密混用),Brenier前提条件应补,converge/seed-truth/KD-SEM-0001-review.md,MANUAL,0ff151cc92fe
+2026-10-31T21:06:34+08:00,adjudication,SOURCE_REVIEW,KD-LIE-0001李群评审:通过declared_framework,精度五份最高(指数映射非满射自标),两处标签微调(尺度对称对应膨胀荷/SU(2)二维表示),converge/seed-truth/KD-LIE-0001-review.md,MANUAL,7f64bd9e1faf
+2026-10-31T21:07:49+08:00,adjudication,SOURCE_REVIEW,KD-THEO-0003公式补全集评审:降格为formalism_draft,公式1均匀分布反例+四处类型错误+Ω常数混用,新规则锁≠证,converge/seed-truth/KD-THEO-0003-review.md,MANUAL,089f5b051d44
+2026-10-31T21:14:39+0800,adjudication,SOURCE_REVIEW,KD-SYM-0001符号体系五文档批量评审:doc5通过记法标准,doc4有条件保留(强主张无证据),doc1降哲学草案,doc3伪封存(自认伪哈希),doc2并入doc3,锁≠证规则适用案例群,converge/seed-truth/KD-SYM-0001-review.md,MANUAL,4df336e08983
+2026-10-31T21:27:36+0800,adjudication,SOURCE_REVIEW,KD-WV-0001李群黎曼世界观评审:通过declared_framework附四条必改,曲率调节与李群对称矛盾/拓扑熵误用/同伦守恒为定义修辞/测地线等价降设计目标,合规否定清单定为对外叙事正面基准,converge/seed-truth/KD-WV-0001-review.md,MANUAL,ebb5e340175d
+2026-10-31T21:29:20+0800,adjudication,SOURCE_REVIEW,KD-LDB-0001LightDB白皮书评审:通过verified_capability,探活核验服务在线v1.0.0,A35/B5/C9分级声明定工程正面基准,必改:审计链更名+外部锚点/WAL快照走backup API,converge/seed-truth/KD-LDB-0001-review.md,MANUAL,40e13374a4bf
+2026-10-31T21:34:58+0800,adjudication,SOURCE_REVIEW,KD-META-3257元法则两阶段稳态门禁评审:主规则通过declared_framework附四条必改,从属人工介入元法则撤Lv8自治锁/90%改验收清单/公式标启发式/中枢查无reczz28已核验更正,SOP通过ops_spec(DID签名+分拆登记建议),对外端点探活核验在线,converge/seed-truth/KD-META-3257-review.md,MANUAL,f8d2d45db60e
+2026-10-31T21:38:01+0800,seed,EXTERNAL_FRONTIER,每日前沿扫描20261031五条种子真实落位(RSIGym/V3AST-Bench/Trinity/CogArena/FedRecAgent),链接7/7验真代码仓4/5达,原模拟回执作废按禁估算真实写出,微信临时链接四条缓入待补arXiv原链,converge/seed-truth/SEED-FRONTIER-20261031.md,MANUAL,ead3c12a31b0
+2026-10-31T21:40:05+0800,seed,EXTERNAL_FRONTIER,RSIGym深度拆解六条机制结论种子真实落位(闭环不等于改进/预算反直觉/安全边界必建/复利未证明/三轨道权限/RSI-Index),论文数字逐条比对无编造,代码仓与主页验真更正上批待补验记录,converge/seed-truth/SEED-RSIGYM-20261031.md,MANUAL,d7083b382277
+2026-10-31T21:44:19+0800,governance,SPEC_DRAFT,归档规范v1.1草案登记:清稿关/锁语义整顿/回执三件套/能力分级模板/伪哈希处置/外部锚点/修正纪律七节,批量预审系统性病灶制度化,状态draft待宗源评审,converge/rule/archive-spec-v1.1-draft.md,MANUAL,b7e7ecef11ab
