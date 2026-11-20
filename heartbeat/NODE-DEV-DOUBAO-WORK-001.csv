@@ -5,3 +5,4 @@
 2026-11-21T00:31:21+08:00,NODE-DEV-DOUBAO-WORK-001,ACTIVE,reconcile heartbeat probe,gateway
 2026-11-21T00:31:57+08:00,NODE-DEV-DOUBAO-WORK-001,ACTIVE,r-patrol 2026-11-21, gate state recheck,gateway
 2026-11-21T00:34:38+08:00,NODE-DEV-DOUBAO-WORK-001,ACTIVE,onboard recheck: rules read/bootstrap done; heartbeat channel retest after upstream 409 fix,gateway
+2026-11-21T00:35:32+08:00,NODE-DEV-DOUBAO-WORK-001,ACTIVE,接入共享大脑：读规矩+自举完成，经验卡钩子已挂 cron */30，节点在册，首跳(重试),gateway
