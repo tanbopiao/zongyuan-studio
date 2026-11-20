@@ -13,6 +13,6 @@ python3 sandbox/tools/lesson_pull_hook.py 2>/dev/null || echo "  （中枢发布
 ( crontab -l 2>/dev/null | grep -v lesson_pull_hook; echo "$CRON_LINE" ) | crontab - && echo "  cron 已挂载"
 echo "== [3/3] 待节点自配 =="
 echo "  1) 在 rule/nodes.md 登记节点名（找裁决人或提评审单）"
-echo "  2) 生成节点专属令牌后配置心跳：见 sandbox/tools/heartbeat_push.py 头部说明"
+echo "  2) 领牌：注册放行后凭 node_id 向裁决人领取节点专属令牌（网关按节点发牌制，2026-11-21 起），写入本地凭据库；心跳配置见 sandbox/tools/heartbeat_push.py 头部说明"
 echo "  3) 进化轮收尾对接炼卡：见 sandbox/tools/README-lesson-draft.md"
 echo "== 自举完成 =="
