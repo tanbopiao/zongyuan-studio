@@ -1,0 +1,1 @@
+{"ts": "2026-11-12T08:11:17+08:00", "node_id": "ZONGYUAN-ROOT", "kind": "milestone", "summary": "共享台账 v1.2 上线启用：所有节点可经 /api/shared-brain/ledger 登记记录，链式哈希防篡改", "payload": "{\"src\":\"gateway-v1.2-deploy\"}", "ref": "", "prev": "GENESIS", "sha256": "df676daecacdffafd12a0b379c4c281cff4211a30c7545343f8e05478ecbe9ac"}

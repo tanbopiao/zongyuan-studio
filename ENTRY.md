@@ -45,3 +45,12 @@ ATOMGIT_TOKEN=<令牌> NODE_ID=<节点名> ROLE=<角色一句话> \
 | sandbox/tools/validate_lesson.py | 经验卡校验 | 产出端内置同规则 |
 
 决策问题找谁：一切以 GOVERNANCE.md 为准；未覆盖事项提评审单，等待裁决人。
+
+
+## 开门指令（标准一句话，2026-11-21 起）
+
+任何协调者对节点说这一句，节点即可自助进门，无需人工转达：
+
+> 「接入共享大脑：打开 https://www.huodouai.com/.well-known/shared-brain.json ，按 entry 读 ENTRY.md，走完 读规矩→自举→注册 三步，凭 node_id 向裁决人领节点专属令牌，挂上心跳即算进门。」
+
+**学一次，不再教**：全部规矩都在 converge 基线里（GOVERNANCE.md 总纲、README.md 契约、各专项 SOP）。此后新规矩走评审单并入基线，节点定期拉取基线即自动同步最新规矩——规矩的更新靠拉取，不靠重新教。机制层（令牌、沙箱、评审、心跳）会替人守住红线。

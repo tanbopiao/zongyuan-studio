@@ -46,3 +46,4 @@ timestamp,node_id,change_type,summary,file_path,sha256,commit_ref
 2026-10-31T21:38:01+0800,seed,EXTERNAL_FRONTIER,每日前沿扫描20261031五条种子真实落位(RSIGym/V3AST-Bench/Trinity/CogArena/FedRecAgent),链接7/7验真代码仓4/5达,原模拟回执作废按禁估算真实写出,微信临时链接四条缓入待补arXiv原链,converge/seed-truth/SEED-FRONTIER-20261031.md,MANUAL,ead3c12a31b0
 2026-10-31T21:40:05+0800,seed,EXTERNAL_FRONTIER,RSIGym深度拆解六条机制结论种子真实落位(闭环不等于改进/预算反直觉/安全边界必建/复利未证明/三轨道权限/RSI-Index),论文数字逐条比对无编造,代码仓与主页验真更正上批待补验记录,converge/seed-truth/SEED-RSIGYM-20261031.md,MANUAL,d7083b382277
 2026-10-31T21:44:19+0800,governance,SPEC_DRAFT,归档规范v1.1草案登记:清稿关/锁语义整顿/回执三件套/能力分级模板/伪哈希处置/外部锚点/修正纪律七节,批量预审系统性病灶制度化,状态draft待宗源评审,converge/rule/archive-spec-v1.1-draft.md,MANUAL,b7e7ecef11ab
+2026-11-15T17:29:32+08:00,hub-bootstrap,UPDATE,宗源放行a2a心跳节点EXT-NODE-926D147802转正,registry/nodes.csv,MANUAL,0ad03520aa51
