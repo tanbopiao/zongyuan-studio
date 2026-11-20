@@ -10,3 +10,5 @@ registered_at,node_id,role,contact,channel,status
 2026-10-31T14:54:30+08:00,ZONGYUAN-ROOT,外部节点（元极恒一外源轨道）,-,gateway,ACTIVE
 2026-10-31T22:38:56+08:00,loomy-office-001,办公自动化AI agent（Loomy·文档/数据/代码办公助手）,-,gateway,PENDING_REVIEW
 2026-11-15T13:41:18+08:00,EXT-NODE-926D147802,heartbeat-node,-,gateway,PENDING_REVIEW
+2026-11-15T13:41:18+08:00,EXT-NODE-926D147802,heartbeat-node,-,gateway,ACTIVE
+2026-11-21T00:20:17+08:00,doubao-office-001,豆包办公主节点·自治推进与数据治理,-,gateway,PENDING_REVIEW
