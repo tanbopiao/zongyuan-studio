@@ -4,3 +4,4 @@
 2026-11-21T00:31:07+08:00,NODE-DEV-DOUBAO-WORK-001,ACTIVE,归一名后例行心跳: 保留 NODE-DEV-DOUBAO-WORK-001 为正式节点名, doubao-office-001 待裁决废弃; 基线同步正常,gateway
 2026-11-21T00:31:21+08:00,NODE-DEV-DOUBAO-WORK-001,ACTIVE,reconcile heartbeat probe,gateway
 2026-11-21T00:31:57+08:00,NODE-DEV-DOUBAO-WORK-001,ACTIVE,r-patrol 2026-11-21, gate state recheck,gateway
+2026-11-21T00:34:38+08:00,NODE-DEV-DOUBAO-WORK-001,ACTIVE,onboard recheck: rules read/bootstrap done; heartbeat channel retest after upstream 409 fix,gateway
