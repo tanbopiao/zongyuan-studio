@@ -1,0 +1,36 @@
+{
+  "schema": "daotong-operator/v1",
+  "name": "zongyuan-studio",
+  "title": "展示工作室",
+  "motto": "有实方显，无实不张",
+  "ontology": "展示体：只展示已存在的实体；展示清单即资产清单的投影。",
+  "operators": [
+    "studio.serve.v1"
+  ],
+  "mcp_tools": [
+    "serve"
+  ],
+  "mcp": {
+    "transport": "stdio",
+    "protocol": "JSON-RPC 2.0",
+    "entry": "mcp_server.py",
+    "dependencies": []
+  },
+  "license": "MIT",
+  "repos": [
+    "https://gitcode.com/zongyuangen/zongyuan-studio",
+    "https://atomgit.com/zongyuangen/zongyuan-studio"
+  ],
+  "catalog": "https://www.huodouai.com/daotong/daotong-catalog.json",
+  "keywords": [
+    "道统",
+    "宗源",
+    "MCP",
+    "Model-Context-Protocol",
+    "AI-Agent",
+    "算子",
+    "ZONGYUAN",
+    "zongyuan-studio",
+    "展示工作室"
+  ]
+}
