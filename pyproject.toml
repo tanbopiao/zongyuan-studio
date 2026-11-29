@@ -1,0 +1,9 @@
+[project]
+name = "zongyuan_studio"
+version = "0.1.0"
+description = "zongyuan-studio 展示工作室（有实方显，无实不张）"
+requires-python = ">=3.9"
+
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
